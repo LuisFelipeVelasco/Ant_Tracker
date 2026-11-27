@@ -429,7 +429,7 @@ def main():
     coord_y = ant_coordinates[:, 1]
     bounding_boxes = []
     label_list = np.unique(ant_labels).tolist()
-    label_list.remove(-1)
+    label_list = [l for l in label_list if l != -1]
     frame_with_boxes = frame.copy()
 
     for label in label_list:
@@ -481,9 +481,8 @@ def main():
 
     while True:
         is_valid, frame = video.read()
-        display_frame = frame.copy()
-
         if is_valid:
+            display_frame = frame.copy()
             # Apply ROI mask to focus on the tracked ant
             frame = apply_roi_mask(frame, roi_corners)
 
