@@ -4,14 +4,6 @@ This project uses computer vision and clustering to detect ants in images and tr
 
 https://github.com/user-attachments/assets/190f7413-f283-4a63-b8aa-6a04f90cb52c
 
-## Features
-
-- Detect and separate ants in a still image.
-- Measure the percentage of each ant that overlaps with a fungus region.
-- Track a selected ant across a video.
-- Plot the ant's trajectory and show when it is over fungus.
-- Implement K-Means and DBSCAN from scratch in the image notebook.
-
 ## How It Works
 
 The image notebook filters reddish-brown pixels, groups the pixels with K-Means or DBSCAN, and compares each ant cluster with a detected fungus mask.
