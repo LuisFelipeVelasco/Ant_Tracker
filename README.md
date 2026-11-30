@@ -1,4 +1,4 @@
-# Ant Detection and Fungus Analysis Using Machine Learning
+# Ant Tracker
 
 This project uses computer vision and clustering to detect ants in images and track one ant through a video. It can also estimate when the tracked ant passes over a fungus region.
 
@@ -29,8 +29,8 @@ Media/ant_video.mp4 is not included in the repository. Add your own video with t
 Python 3.9 or newer is recommended.
 
 ```bash
-git clone https://github.com/LuisFelipeVelasco/Ant-Detection-and-Fungus-Analysis-Using-Machine-Learning.git
-cd Ant-Detection-and-Fungus-Analysis-Using-Machine-Learning
+git clone https://github.com/LuisFelipeVelasco/Ant_Tracker.git
+cd Ant_Tracker
 
 python -m venv venv
 ```
