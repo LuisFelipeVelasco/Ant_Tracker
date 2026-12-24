@@ -1,8 +1,9 @@
 # Ant Tracker
 
 This project uses computer vision and clustering to detect ants in images and track one ant through a video. It can also estimate when the tracked ant passes over a fungus region.
-
-https://github.com/user-attachments/assets/190f7413-f283-4a63-b8aa-6a04f90cb52c
+<p align="center">
+  <img width="60%"  alt="Tracking" src="Media/ant_tracker.gif" />
+</p>
 
 ## How It Works
 
