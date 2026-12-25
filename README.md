@@ -2,7 +2,7 @@
 
 This project uses computer vision and clustering to detect ants in images and track one ant through a video. It can also estimate when the tracked ant passes over a fungus region.
 <p align="center">
-  <img width="60%"  alt="Tracking" src="Media/ant_tracker.gif" />
+  <img width="100%"  alt="Tracking" src="Media/ant_tracker.gif" />
 </p>
 
 ## How It Works
