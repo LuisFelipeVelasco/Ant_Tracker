@@ -23,7 +23,7 @@ Vision_Processing/
   Ant_Tracker.py
 ```
 
-Media/ant_video.mp4 is not included in the repository. Add your own video with that name, or download the test video linked below.
+Media/ant_video.mp4 is not included in the repository. Add your own video with that name, or download the test video: [Google Drive](https://drive.google.com/file/d/13vYUA2h4e6-osCQqmZZM_C5nuIGg-Pg6/view?usp=sharing).
 
 ## Setup
 
@@ -65,7 +65,6 @@ python Ant_Tracker.py
 
 The first frame will show boxes around detected ants. Enter the label of the ant you want to follow, and choose whether to detect fungus interaction. Press `d` in the video window to stop tracking and display the trajectory plot.
 
-The test video is available from [Google Drive](https://drive.google.com/file/d/13vYUA2h4e6-osCQqmZZM_C5nuIGg-Pg6/view?usp=sharing).
 
 ## Run the Image Notebook
 
