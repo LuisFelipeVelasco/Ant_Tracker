@@ -1,4 +1,4 @@
-# Ant Tracker
+# ant-tracker
 
 This project uses computer vision and clustering to detect ants in images and track one ant through a video. It can also estimate when the tracked ant passes over a fungus region.
 <p align="center">
@@ -19,8 +19,8 @@ media/
   fungus.png
   ant_video.mp4
 vision_processing/
-  Ant_Fungus_Interaction_Analysis.ipynb
-  Ant_Tracker.py
+  ant_fungus_interaction_analysis.ipynb
+  ant_tracker.py
 ```
 
 media/ant_video.mp4 is not included in the repository. Add your own video with that name, or download the test video: [Google Drive](https://drive.google.com/file/d/13vYUA2h4e6-osCQqmZZM_C5nuIGg-Pg6/view?usp=sharing).
@@ -60,7 +60,7 @@ Place a video at `media/ant_video.mp4`, then run:
 
 ```bash
 cd vision_processing
-python Ant_Tracker.py
+python ant_tracker.py
 ```
 
 The first frame will show boxes around detected ants. Enter the label of the ant you want to follow, and choose whether to detect fungus interaction. Press `d` in the video window to stop tracking and display the trajectory plot.
@@ -68,7 +68,7 @@ The first frame will show boxes around detected ants. Enter the label of the ant
 
 ## Run the Image Notebook
 
-Open Ant_Fungus_Interaction_Analysis.ipynb in Google Colab. The notebook downloads the test images automatically.
+Open ant_fungus_interaction_analysis.ipynb in Google Colab. The notebook downloads the test images automatically.
 
 The notebook is designed for Colab because it uses `google.colab.patches.cv2_imshow` and shell-based downloads. For local Jupyter use, replace that display function and download commands with local image paths and a Matplotlib display.
 
