@@ -2,7 +2,7 @@
 
 This project uses computer vision and clustering to detect ants in images and track one ant through a video. It can also estimate when the tracked ant passes over a fungus region.
 <p align="center">
-  <img width="100%"  alt="Tracking" src="Media/ant_tracker.gif" />
+  <img width="100%"  alt="Tracking" src="media/ant_tracker.gif" />
 </p>
 
 ## How It Works
@@ -14,24 +14,24 @@ The video tracker filters ant-colored pixels in the first frame, lets the user s
 ## Project Structure
 
 ```text
-Media/
+media/
   ants.png
   fungus.png
   ant_video.mp4
-Vision_Processing/
+vision_processing/
   Ant_Fungus_Interaction_Analysis.ipynb
   Ant_Tracker.py
 ```
 
-Media/ant_video.mp4 is not included in the repository. Add your own video with that name, or download the test video: [Google Drive](https://drive.google.com/file/d/13vYUA2h4e6-osCQqmZZM_C5nuIGg-Pg6/view?usp=sharing).
+media/ant_video.mp4 is not included in the repository. Add your own video with that name, or download the test video: [Google Drive](https://drive.google.com/file/d/13vYUA2h4e6-osCQqmZZM_C5nuIGg-Pg6/view?usp=sharing).
 
 ## Setup
 
 Python 3.9 or newer is recommended.
 
 ```bash
-git clone https://github.com/LuisFelipeVelasco/Ant_Tracker.git
-cd Ant_Tracker
+git clone https://github.com/LuisFelipeVelasco/ant-tracker.git
+cd ant-tracker
 
 python -m venv venv
 ```
@@ -56,10 +56,10 @@ pip install opencv-python scikit-learn numpy matplotlib
 
 ## Run the Video Tracker
 
-Place a video at `Media/ant_video.mp4`, then run:
+Place a video at `media/ant_video.mp4`, then run:
 
 ```bash
-cd Vision_Processing
+cd vision_processing
 python Ant_Tracker.py
 ```
 

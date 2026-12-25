@@ -415,7 +415,7 @@ def plot_trajectory(x_coords, y_coords, point_size, colors, frame_width, frame_h
 def main():
     # ── Load first frame ──────────────────────────────────────────────────────
     BASE = os.path.dirname(os.path.abspath(__file__))
-    video = cv.VideoCapture(os.path.join(BASE, "../Media/ant_video.mp4"))
+    video = cv.VideoCapture(os.path.join(BASE, "../media/ant_video.mp4"))
     is_valid, frame = video.read()
     rows    = frame.shape[0]
     columns = frame.shape[1]
